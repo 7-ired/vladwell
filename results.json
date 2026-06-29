@@ -1,0 +1,27 @@
+{
+  "date": "2026-06-29",
+  "count": 1,
+  "jobs": [
+    {
+      "title": "Teacher of English",
+      "datePosted": "2026-06-24",
+      "occupationalCategory": "teacher",
+      "employmentType": ["FULL_TIME"],
+      "jobLocation": {
+        "address": {
+          "addressLocality": "London",
+          "addressRegion": "London",
+          "streetAddress": "Kilburn Park Road",
+          "postalCode": "NW6 5SN",
+          "addressCountry": "GB"
+        }
+      },
+      "url": "https://teaching-vacancies.service.gov.uk/jobs/teacher-of-english-st-augustine-s-federated-schools-ce-high-school",
+      "hiringOrganization": {
+        "name": "St Augustine's Federated Schools: CE High School",
+        "sameAs": "http://www.stahigh.org"
+      },
+      "validThrough": "2026-07-01T12:00:00+01:00"
+    }
+  ]
+}
